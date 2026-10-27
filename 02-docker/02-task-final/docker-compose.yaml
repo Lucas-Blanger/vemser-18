@@ -40,7 +40,7 @@ services:
     image: traefik:v3.6
     command: --providers.docker
     ports:
-      - "80:80"
+      - 80:80
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
 
@@ -123,7 +123,7 @@ services:
   # The MySQL service is used to provide the database for the application.
   # The image for this service comes directly from Docker Hub and is a Docker
   # Official Image.
-  #
+
   # The data is persisted in a volume named todo-mysql-data. Using a volume
   # allows us to take down the services without losing the data. When we start
   # the services again, the data will still be there (assuming we didn't delete
