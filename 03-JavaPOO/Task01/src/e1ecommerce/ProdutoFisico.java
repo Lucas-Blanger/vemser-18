@@ -1,9 +1,8 @@
 package e1ecommerce;
 
-public class ProdutoFisico extends Produto{
+public class ProdutoFisico extends Produto {
     private double peso;
     private double taxaFrete;
-
 
     public ProdutoFisico(String nome, double precoBase, double peso, double taxaFrete) {
         super(nome, precoBase);
@@ -28,8 +27,14 @@ public class ProdutoFisico extends Produto{
     }
 
     @Override
-    public double calcularPrecoFinal(){
+    public double calcularPrecoFinal() {
         double frete = taxaFrete * peso;
         return frete + super.getPrecoBase();
+    }
+
+    @Override
+    public String toString() {
+        return String.format("%s | Peso: %.2f kg | Taxa Frete/kg: R$ %.2f",
+                super.toString(), peso, taxaFrete);
     }
 }

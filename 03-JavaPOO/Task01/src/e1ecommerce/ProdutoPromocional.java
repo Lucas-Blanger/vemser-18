@@ -1,6 +1,6 @@
 package e1ecommerce;
 
-public class ProdutoPromocional extends Produto{
+public class ProdutoPromocional extends Produto {
     private double descontoPercentual;
 
     public ProdutoPromocional(String nome, double precoBase, double descontoPercentual) {
@@ -17,7 +17,13 @@ public class ProdutoPromocional extends Produto{
     }
 
     @Override
-    public double calcularPrecoFinal(){
+    public double calcularPrecoFinal() {
         return super.getPrecoBase() - (super.getPrecoBase() * (this.descontoPercentual / 100));
+    }
+
+    @Override
+    public String toString() {
+        return String.format("%s | Desconto: %.1f%%",
+                super.toString(), descontoPercentual);
     }
 }

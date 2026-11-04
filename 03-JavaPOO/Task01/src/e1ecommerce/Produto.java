@@ -17,7 +17,13 @@ public class Produto {
         return precoBase;
     }
 
-    public double calcularPrecoFinal(){
+    public double calcularPrecoFinal() {
         return precoBase;
+    }
+
+    @Override
+    public String toString() {
+        return String.format("Nome: %s | Preço Base: R$ %.2f | Preço Final: R$ %.2f",
+                nome, precoBase, calcularPrecoFinal());
     }
 }

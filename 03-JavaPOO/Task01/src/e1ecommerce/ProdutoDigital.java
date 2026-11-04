@@ -1,6 +1,6 @@
 package e1ecommerce;
 
-public class ProdutoDigital extends Produto{
+public class ProdutoDigital extends Produto {
     private double tamanhoArquivoMB;
     private double taxaDownload;
 
@@ -27,8 +27,14 @@ public class ProdutoDigital extends Produto{
     }
 
     @Override
-    public double calcularPrecoFinal(){
+    public double calcularPrecoFinal() {
         double taxa = tamanhoArquivoMB * taxaDownload;
         return taxa + super.getPrecoBase();
+    }
+
+    @Override
+    public String toString() {
+        return String.format("%s | Tamanho: %.2f MB | Taxa/MB: R$ %.2f",
+                super.toString(), tamanhoArquivoMB, taxaDownload);
     }
 }
