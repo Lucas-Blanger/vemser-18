@@ -1,6 +1,6 @@
 package e3jogorpg;
 
-public class Guerreiro extends Personagem{
+public class Guerreiro extends Personagem {
     private int armadura;
 
     public Guerreiro(String nome, int vida, int nivel, int armadura) {
@@ -9,7 +9,16 @@ public class Guerreiro extends Personagem{
     }
 
     @Override
+    public void atacar(Personagem alvo) {
+        super.atacar(alvo);
+    }
+
+    @Override
     public boolean receberDano(int dano) {
+        if (!estaVivo()) {
+            return super.receberDano(dano);
+        }
+
         int danoRestante = dano;
 
         if (this.armadura > 0) {

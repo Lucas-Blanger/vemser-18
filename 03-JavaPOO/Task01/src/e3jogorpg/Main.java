@@ -10,30 +10,23 @@ public class Main {
         System.out.println("Mago: " + mago.getNome() + " | Mana: " + mago.getMana());
         System.out.println("Arqueiro: " + arqueiro.getNome() + " | Chance Crítico: " + arqueiro.getChanceCritico());
 
-
-
         System.out.println("--- TURNO 1 ---");
-        int danoMago = mago.atacar();
-        guerreiro.receberDano(danoMago);
+        mago.atacar(guerreiro);
 
         System.out.println();
-
 
         System.out.println("TURNO 2");
         if (guerreiro.estaVivo()) {
-            danoMago = mago.atacar(); //sem mana
-            guerreiro.receberDano(danoMago);
+            mago.atacar(guerreiro); //sem mana
         }
 
         System.out.println();
-
 
         System.out.println("TURNO 3 (Sequência do Arqueiro)");
         for (int i = 1; i <= 4; i++) {
             if (mago.estaVivo()) {
                 System.out.print("Ataque " + i + ": ");
-                int danoArqueiro = arqueiro.atacar();
-                mago.receberDano(danoArqueiro);
+                arqueiro.atacar(mago);
             } else {
                 System.out.println("O Mago " + mago.getNome() + " já foi derrotado! " + arqueiro.getNome() + " parou de atacar.");
                 break;
@@ -42,11 +35,9 @@ public class Main {
 
         System.out.println();
 
-
         System.out.println("TURNO 4 (Golpe Fatal)");
         if (mago.estaVivo()) {
-            int danoGuerreiro = guerreiro.atacar();
-            mago.receberDano(danoGuerreiro);
+            guerreiro.atacar(mago);
         } else {
             System.out.println("O Mago " + mago.getNome() + " já está fora de combate!");
         }

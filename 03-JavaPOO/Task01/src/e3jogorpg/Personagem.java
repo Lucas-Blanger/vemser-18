@@ -39,8 +39,15 @@ public class Personagem {
         return this.vida > 0;
     }
 
-    public int atacar() {
-        return this.nivel * 10;
+    public void atacar(Personagem alvo) {
+        if (!estaVivo()) {
+            System.out.println(this.nome + " está derrotado e não pode atacar!");
+            return;
+        }
+
+        int dano = this.nivel * 10;
+        System.out.println(this.nome + " atacou " + alvo.getNome() + "!");
+        alvo.receberDano(dano);
     }
 
     public boolean receberDano(int dano) {
