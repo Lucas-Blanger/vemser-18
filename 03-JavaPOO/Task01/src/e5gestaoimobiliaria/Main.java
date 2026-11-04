@@ -23,7 +23,7 @@ public class Main {
             double valorBaseAluguel = ler.nextDouble();
 
             if (tipo == 1) {
-                System.out.print("Tamanho do Quintal : ");
+                System.out.print("Tamanho do Quintal: ");
                 double tamanhoQuintal = ler.nextDouble();
 
                 System.out.print("Possui Piscina? (true/false): ");
@@ -44,12 +44,12 @@ public class Main {
             }
         }
 
+        System.out.println("Lista de Imoveis");
+
         for (int i = 0; i < portfolio.length; i++) {
-            System.out.printf("Imóvel %d: %s | Área: %.2f m | Valor Total Locação: R$ %.2f\n",
-                    (i + 1),
-                    portfolio[i].getEndereco(),
-                    portfolio[i].getAreaTotal(),
-                    portfolio[i].calcularValorTotalLocacao());
+            System.out.println("\nImovel " + (i + 1));
+            portfolio[i].exibirDados();
+            System.out.println("----------------------------------------");
         }
 
         ler.close();
