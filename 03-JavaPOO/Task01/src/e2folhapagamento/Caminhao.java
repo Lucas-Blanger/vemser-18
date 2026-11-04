@@ -1,6 +1,6 @@
 package e2folhapagamento;
 
-public class Caminhao extends Veiculo{
+public class Caminhao extends Veiculo {
     private double capacidadeCargaToneladas;
     private int quantidadeEixos;
 
@@ -26,5 +26,17 @@ public class Caminhao extends Veiculo{
         double taxaCarga = this.getCapacidadeCargaToneladas() * 50.00;
 
         return impostoBase + taxaEixos + taxaCarga;
+    }
+
+    @Override
+    public void exibirDados() {
+        System.out.println("Tipo: Caminhão");
+        System.out.println("Marca: " + getMarca());
+        System.out.println("Modelo: " + getModelo());
+        System.out.println("Ano de Fabricação: " + getAnoFabricacao());
+        System.out.printf("Preço Base: R$ %.2f%n", getPrecoBase());
+        System.out.println("Capacidade de Carga: " + getCapacidadeCargaToneladas() + " toneladas");
+        System.out.println("Quantidade de Eixos: " + getQuantidadeEixos());
+        System.out.printf("Imposto: R$ %.2f%n", calcularImposto());
     }
 }

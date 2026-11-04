@@ -30,8 +30,16 @@ public class Veiculo {
     }
 
     // 4% sobre o preço
-    public double calcularImposto(){
+    public double calcularImposto() {
         return getPrecoBase() * 0.04;
     }
 
+    public void exibirDados() {
+        System.out.println("Tipo: Veículo");
+        System.out.println("Marca: " + getMarca());
+        System.out.println("Modelo: " + getModelo());
+        System.out.println("Ano de Fabricação: " + getAnoFabricacao());
+        System.out.printf("Preço Base: R$ %.2f%n", getPrecoBase());
+        System.out.printf("Imposto: R$ %.2f%n", calcularImposto());
+    }
 }
