@@ -1,9 +1,7 @@
 package e1ecommerce;
 
-
 import java.util.ArrayList;
 import java.util.Scanner;
-
 
 public class Main {
     public static void main(String[] args) {
@@ -12,10 +10,10 @@ public class Main {
 
         System.out.print("Quantos produtos deseja cadastrar no carrinho? ");
         int quantidade = ler.nextInt();
-        ler.nextLine();
+        ler.nextLine(); // Limpa a quebra de linha
 
         for (int i = 0; i < quantidade; i++) {
-            System.out.println("Cadastrando Produto " + (i + 1));
+            System.out.println("\n--- Cadastrando Produto " + (i + 1) + " ---");
             System.out.println("1 - Produto Físico | 2 - Produto Digital | 3 - Produto Promocional");
             System.out.print("Escolha o tipo: ");
             int opcao = ler.nextInt();
@@ -48,16 +46,14 @@ public class Main {
             }
         }
 
-
         double totalCarrinho = 0.0;
-        System.out.println("RESUMO DO CARRINHO");
+        System.out.println("\n================ RESUMO DO CARRINHO ================");
 
         for (int i = 0; i < carrinho.size(); i++) {
             Produto p = carrinho.get(i);
-            double precoFinal = p.calcularPrecoFinal();
-            totalCarrinho += precoFinal;
+            totalCarrinho += p.calcularPrecoFinal();
 
-            System.out.println("Item " + (i + 1) + ": " + p.getNome() + " | Preço Final: R$ " + String.format("%.2f", precoFinal));
+            System.out.println("Item " + (i + 1) + " | " + p.toString());
         }
 
         System.out.println("---------------------------------------------------");
