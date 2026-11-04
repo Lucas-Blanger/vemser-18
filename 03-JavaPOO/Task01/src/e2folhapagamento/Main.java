@@ -8,7 +8,7 @@ public class Main {
 
         Veiculo[] frota = new Veiculo[2];
 
-        for(int i = 0; i < frota.length; i++){
+        for (int i = 0; i < frota.length; i++) {
             System.out.println("Cadastro do Veículo " + (i + 1));
             System.out.println("1 - Carro | 2 - Caminhão");
             System.out.print("Escolha o tipo de veículo: ");
@@ -28,7 +28,7 @@ public class Main {
             System.out.print("Preço Base: R$ ");
             double precoBase = ler.nextDouble();
 
-            if(op == 1){
+            if (op == 1) {
                 System.out.print("Quantidade de Portas: ");
                 int portas = ler.nextInt();
 
@@ -36,7 +36,7 @@ public class Main {
                 boolean ar = ler.nextBoolean();
 
                 frota[i] = new Carro(marca, modelo, ano, precoBase, portas, ar);
-            }else if(op == 2){
+            } else if (op == 2) {
                 System.out.print("Capacidade de Carga (Toneladas): ");
                 double carga = ler.nextDouble();
 
@@ -44,13 +44,17 @@ public class Main {
                 int eixos = ler.nextInt();
 
                 frota[i] = new Caminhao(marca, modelo, ano, precoBase, carga, eixos);
-            }else{
+            } else {
                 frota[i] = new Veiculo(marca, modelo, ano, precoBase);
             }
         }
 
         for (int i = 0; i < frota.length; i++) {
-            System.out.printf("Imposto do veículo %s: R$%.2f\n", frota[i].getModelo(), frota[i].calcularImposto());
+            System.out.println("\nDados do veículo " + (i + 1));
+            frota[i].exibirDados();
+            System.out.println("-----------------------------");
         }
+
+        ler.close();
     }
 }
