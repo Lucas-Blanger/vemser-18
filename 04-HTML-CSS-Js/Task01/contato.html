@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VivaVida Saúde - Cotação e Atendimento</title>
+    <meta
+      name="description"
+      content="Solicite uma cotação ou fale com o atendimento ao beneficiário."
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link"
+      >Pular para o conteúdo principal</a
+    >
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Menu principal">
+          <a href="index.html" class="logo">
+            <img
+              src="img/logo.svg"
+              alt="VivaVida Saúde - ir para a página inicial"
+              width="200"
+              height="56"
+            />
+          </a>
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="planos.html">Planos e Coberturas</a></li>
+            <li>
+              <a href="contato.html" aria-current="page"
+                >Cotação e Atendimento</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div
+        class="barra-acessibilidade"
+        role="group"
+        aria-label="Ferramentas de acessibilidade"
+      >
+        <div class="container">
+          <p class="rotulo">Acessibilidade</p>
+          <button
+            type="button"
+            id="btn-aumentar-fonte"
+            aria-label="A+ (aumentar tamanho da fonte)"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            id="btn-diminuir-fonte"
+            aria-label="A- (diminuir tamanho da fonte)"
+          >
+            A-
+          </button>
+          <button type="button" id="btn-alto-contraste" aria-pressed="false">
+            Alto contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" tabindex="-1">
+      <div class="container">
+        <h1>Cotação e atendimento</h1>
+        <p class="lead">
+          Peça uma cotação ou fale com o atendimento ao beneficiário. Retornamos
+          em até 1 dia útil.
+        </p>
+
+        <figure class="infografico">
+          <img
+            src="img/etapas-atendimento.svg"
+            alt="Infográfico com três etapas: 1, preencha o formulário informando seus dados e a modalidade de interesse; 2, receba a proposta de um consultor em até 1 dia útil; 3, ative o seu plano e use os serviços após as carências."
+            width="840"
+            height="220"
+          />
+          <figcaption>Como funciona a solicitação de cotação.</figcaption>
+        </figure>
+
+        <div class="layout-contato">
+          <div>
+            <section id="area-formulario" aria-labelledby="titulo-form">
+              <h2 id="titulo-form" tabindex="-1">Preencha seus dados</h2>
+              <p>Campos com * são obrigatórios.</p>
+
+              <form id="form-contato">
+                <fieldset>
+                  <legend>Tipo de solicitação *</legend>
+                  <div class="opcao">
+                    <input type="radio" id="tipo-cotacao" name="tipo" value="cotacao" required />
+                    <label for="tipo-cotacao">Quero uma cotação</label>
+                  </div>
+                  <div class="opcao">
+                    <input type="radio" id="tipo-atendimento" name="tipo" value="atendimento" required />
+                    <label for="tipo-atendimento">Sou beneficiário e preciso de atendimento</label>
+                  </div>
+                </fieldset>
+
+                <fieldset>
+                  <legend>Modalidade do plano *</legend>
+                  <div class="opcao">
+                    <input type="radio" id="modalidade-individual" name="modalidade" value="individual" required />
+                    <label for="modalidade-individual">Individual</label>
+                  </div>
+                  <div class="opcao">
+                    <input type="radio" id="modalidade-familiar" name="modalidade" value="familiar" required />
+                    <label for="modalidade-familiar">Familiar</label>
+                  </div>
+                  <div class="opcao">
+                    <input type="radio" id="modalidade-empresarial" name="modalidade" value="empresarial" required />
+                    <label for="modalidade-empresarial">Empresarial</label>
+                  </div>
+                </fieldset>
+
+                <fieldset>
+                  <legend>Seus dados</legend>
+
+                  <div class="campo">
+                    <label for="nome">Nome completo *</label>
+                    <p class="dica" id="dica-nome">Como aparece no seu documento.</p>
+                    <input
+                      id="nome"
+                      name="nome"
+                      aria-describedby="dica-nome"
+                      type="text"
+                      placeholder="Ex.: Maria da Silva"
+                      autocomplete="name"
+                      required
+                      aria-required="true"
+                      minlength="5"
+                    />
+                  </div>
+
+                  <div class="campo">
+                    <label for="cpf">CPF *</label>
+                    <p class="dica" id="dica-cpf">Apenas números ou no formato 000.000.000-00.</p>
+                    <input
+                      id="cpf"
+                      name="cpf"
+                      aria-describedby="dica-cpf"
+                      type="text"
+                      placeholder="000.000.000-00"
+                      inputmode="numeric"
+                      autocomplete="off"
+                      required
+                      aria-required="true"
+                      maxlength="14"
+                      pattern="\d{3}\.?\d{3}\.?\d{3}-?\d{2}"
+                      title="CPF com 11 números"
+                    />
+                  </div>
+
+                  <div class="campo">
+                    <label for="nascimento">Data de nascimento *</label>
+                    <p class="dica" id="dica-nascimento">Dia/mês/ano. Exemplo: 25/03/1990.</p>
+                    <input
+                      id="nascimento"
+                      name="nascimento"
+                      aria-describedby="dica-nascimento"
+                      type="text"
+                      placeholder="DD/MM/AAAA"
+                      inputmode="numeric"
+                      autocomplete="bday"
+                      required
+                      aria-required="true"
+                      maxlength="10"
+                      pattern="(0[1-9]|[12]\d|3[01])/(0[1-9]|1[0-2])/\d{4}"
+                      title="Data no formato DD/MM/AAAA"
+                    />
+                  </div>
+
+                </fieldset>
+
+                <fieldset>
+                  <legend>Como falar com você</legend>
+
+                  <div class="campo">
+                    <label for="email">E-mail *</label>
+                    <p class="dica" id="dica-email">Exemplo: nome@email.com</p>
+                    <input
+                      id="email"
+                      name="email"
+                      aria-describedby="dica-email"
+                      type="email"
+                      placeholder="nome@email.com"
+                      autocomplete="email"
+                      inputmode="email"
+                      required
+                      aria-required="true"
+                    />
+                  </div>
+
+                  <div class="campo">
+                    <label for="telefone">Telefone com DDD *</label>
+                    <p class="dica" id="dica-telefone">Exemplo: (48) 91234-5678</p>
+                    <input
+                      id="telefone"
+                      name="telefone"
+                      aria-describedby="dica-telefone"
+                      type="tel"
+                      placeholder="(48) 91234-5678"
+                      autocomplete="tel"
+                      inputmode="tel"
+                      required
+                      aria-required="true"
+                      pattern="\(?\d{2}\)?\s?9?\d{4}-?\d{4}"
+                      title="Telefone com DDD"
+                    />
+                  </div>
+
+                  <div class="campo">
+                    <label for="cidade">Cidade *</label>
+                    <input
+                      id="cidade"
+                      name="cidade"
+                      type="text"
+                      placeholder="Ex.: Florianópolis"
+                      autocomplete="address-level2"
+                      required
+                      aria-required="true"
+                      minlength="2"
+                    />
+                  </div>
+
+                </fieldset>
+
+                  <div class="campo">
+                    <label for="mensagem">Mensagem (opcional)</label>
+                    <p class="dica" id="dica-mensagem">Não informe dados de saúde sensíveis aqui.</p>
+                    <textarea
+                      id="mensagem"
+                      name="mensagem"
+                      aria-describedby="dica-mensagem"
+                      placeholder="Ex.: Quero conhecer o plano familiar."
+                      maxlength="500"
+                      rows="4"
+                    ></textarea>
+                  </div>
+
+                <div class="opcao">
+                  <input type="checkbox" id="consentimento" name="consentimento" required aria-required="true" />
+                  <label for="consentimento">Autorizo o uso dos meus dados para contato sobre esta solicitação, conforme a LGPD. *</label>
+                </div>
+
+                <button type="submit">Enviar solicitação</button>
+              </form>
+            </section>
+
+            <section id="sucesso" class="sucesso" aria-labelledby="titulo-sucesso" tabindex="-1" hidden>
+              <h2 id="titulo-sucesso">Solicitação enviada</h2>
+              <p>Recebemos o seu pedido. Um consultor entrará em contato em até 1 dia útil.</p>
+              <a class="btn" href="index.html">Voltar ao início</a>
+            </section>
+          </div>
+
+          <aside aria-labelledby="titulo-canais-contato">
+            <h2 id="titulo-canais-contato">Outros canais</h2>
+            <article class="card card-emergencia">
+              <h3>Emergência</h3>
+              <p><strong>Risco de vida? Ligue 192 (SAMU).</strong></p>
+              <a class="btn btn-perigo" href="tel:192"
+                >Ligar para o SAMU (192)</a
+              >
+            </article>
+            <article class="card">
+              <h3>Central 24 horas</h3>
+              <p>Beneficiários: <a href="tel:08000000000">0800 000 0000</a></p>
+              <h3>Ouvidoria</h3>
+              <p>
+                <a href="tel:08000000001">0800 000 0001</a><br />
+                <a href="mailto:ouvidoria@vivavida.example"
+                  >ouvidoria@vivavida.example</a
+                >
+              </p>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <section aria-labelledby="rodape-institucional">
+          <h2 id="rodape-institucional">VivaVida Saúde</h2>
+          <p>
+            Operadora fictícia criada para fins didáticos. Registro ANS nº
+            000000 (fictício).
+          </p>
+          <p>Cuidar de você com clareza, respeito e acessibilidade.</p>
+        </section>
+        <section aria-labelledby="rodape-emergencia">
+          <h2 id="rodape-emergencia">Emergência e ouvidoria</h2>
+          <ul class="lista-simples">
+            <li>Risco de vida: ligue <a href="tel:192">192 (SAMU)</a></li>
+            <li>
+              Central 24 horas: <a href="tel:08000000000">0800 000 0000</a>
+            </li>
+            <li>
+              Ouvidoria: <a href="tel:08000000001">0800 000 0001</a> ou
+              <a href="mailto:ouvidoria@vivavida.example"
+                >ouvidoria@vivavida.example</a
+              >
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="container">
+        <p class="copy">
+          <small
+            >&copy; <span id="ano-atual">2026</span> VivaVida Saúde. Todos os
+            direitos reservados.</small
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

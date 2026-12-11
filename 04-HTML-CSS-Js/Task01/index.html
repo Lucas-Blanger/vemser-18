@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VivaVida Saúde - Início</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link"
+      >Pular para o conteúdo principal</a
+    >
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Menu principal">
+          <a href="index.html" class="logo">
+            <img
+              src="img/logo.svg"
+              alt="VivaVida Saúde - ir para a página inicial"
+              width="200"
+              height="56"
+            />
+          </a>
+          <ul class="nav-links">
+            <li><a href="index.html" aria-current="page">Início</a></li>
+            <li><a href="planos.html">Planos e Coberturas</a></li>
+            <li><a href="contato.html">Cotação e Atendimento</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div
+        class="barra-acessibilidade"
+        role="group"
+        aria-label="Ferramentas de acessibilidade"
+      >
+        <div class="container">
+          <p class="rotulo">Acessibilidade</p>
+          <button
+            type="button"
+            id="btn-aumentar-fonte"
+            aria-label="A+ (aumentar tamanho da fonte)"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            id="btn-diminuir-fonte"
+            aria-label="A- (diminuir tamanho da fonte)"
+          >
+            A-
+          </button>
+          <button type="button" id="btn-alto-contraste" aria-pressed="false">
+            Alto contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" tabindex="-1">
+      <div class="container">
+        <h1>
+          Plano de saúde sem letra miúda
+        </h1>
+        <p class="lead">
+          Rede credenciada, central de atendimento 24 horas e um site que
+          funciona com teclado, leitor de tela e zoom. Se precisar de ajuda,
+          é só ligar.
+        </p>
+        <div class="acoes">
+          <a class="btn" href="contato.html">Solicitar cotação</a>
+          <a class="btn btn-secundario" href="planos.html"
+            >Conhecer os planos</a
+          >
+        </div>
+
+        <figure class="destaque-imagem">
+          <img
+            id="imagem-banner"
+            src="img/banner-atendimento.svg"
+            alt=""
+            width="960"
+            height="400"
+          />
+          <div class="controle-imagem">
+            <button
+              type="button"
+              id="btn-filtro-imagem"
+              class="btn-secundario"
+              aria-pressed="false"
+            >
+              Alternar filtro da imagem
+            </button>
+            <p id="filtro-atual" role="status">Filtro atual: original</p>
+          </div>
+          <figcaption>
+            Atendimento humano e acolhedor, do primeiro contato ao dia a dia do
+            seu plano.
+          </figcaption>
+        </figure>
+
+        <section class="secao" aria-labelledby="titulo-diferenciais">
+          <h2 id="titulo-diferenciais">Nossos diferenciais</h2>
+          <div class="grade">
+            <article class="card">
+              <h3>Rede credenciada ampla</h3>
+              <p>
+                Hospitais, clínicas e laboratórios perto de você, com busca
+                simples por cidade e especialidade.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Atendimento 24 horas</h3>
+              <p>
+                Central de orientação por telefone todos os dias, inclusive
+                feriados.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Site acessível</h3>
+              <p>
+                Navegação por teclado, textos ampliáveis, alto contraste e
+                linguagem simples em todo o site.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="secao" aria-labelledby="titulo-canais">
+          <h2 id="titulo-canais">Atendimento e emergência</h2>
+          <div class="grade">
+            <article class="card card-emergencia">
+              <h3>Emergência</h3>
+              <p>
+                <strong>Risco de vida? Ligue 192 (SAMU)</strong> ou vá ao
+                pronto-socorro mais próximo. Beneficiários também podem pedir
+                orientação à central 24 horas.
+              </p>
+              <a class="btn btn-perigo" href="tel:192"
+                >Ligar para o SAMU (192)</a
+              >
+            </article>
+            <article class="card">
+              <h3>Central 24 horas</h3>
+              <p>Dúvidas, autorizações e orientações para beneficiários.</p>
+              <a class="btn" href="tel:08000000000">Ligar 0800 000 0000</a>
+            </article>
+            <article class="card">
+              <h3>Cotação online</h3>
+              <p>Preencha o formulário e receba uma proposta personalizada.</p>
+              <a class="btn btn-secundario" href="contato.html"
+                >Pedir cotação</a
+              >
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <section aria-labelledby="rodape-institucional">
+          <h2 id="rodape-institucional">VivaVida Saúde</h2>
+          <p>
+            Operadora fictícia criada para fins didáticos. Registro ANS nº
+            000000 (fictício).
+          </p>
+          <p>Cuidar de você com clareza, respeito e acessibilidade.</p>
+        </section>
+        <section aria-labelledby="rodape-emergencia">
+          <h2 id="rodape-emergencia">Emergência e ouvidoria</h2>
+          <ul class="lista-simples">
+            <li>Risco de vida: ligue <a href="tel:192">192 (SAMU)</a></li>
+            <li>
+              Central 24 horas: <a href="tel:08000000000">0800 000 0000</a>
+            </li>
+            <li>
+              Ouvidoria: <a href="tel:08000000001">0800 000 0001</a> ou
+              <a href="mailto:ouvidoria@vivavida.example"
+                >ouvidoria@vivavida.example</a
+              >
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="container">
+        <p class="copy">
+          <small
+            >&copy; <span id="ano-atual">2026</span> VivaVida Saúde. Todos os
+            direitos reservados.</small
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

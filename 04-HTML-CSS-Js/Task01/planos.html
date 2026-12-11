@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Planos e Coberturas - VivaVida Saúde</title>
+    <meta
+      name="description"
+      content="Modalidades de plano, prazos de carência e coberturas da VivaVida Saúde."
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link"
+      >Pular para o conteúdo principal</a
+    >
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Menu principal">
+          <a href="index.html" class="logo">
+            <img
+              src="img/logo.svg"
+              alt="VivaVida Saúde - ir para a página inicial"
+              width="200"
+              height="56"
+            />
+          </a>
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li>
+              <a href="planos.html" aria-current="page">Planos e Coberturas</a>
+            </li>
+            <li><a href="contato.html">Cotação e Atendimento</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div
+        class="barra-acessibilidade"
+        role="group"
+        aria-label="Ferramentas de acessibilidade"
+      >
+        <div class="container">
+          <p class="rotulo">Acessibilidade</p>
+          <button
+            type="button"
+            id="btn-aumentar-fonte"
+            aria-label="A+ (aumentar tamanho da fonte)"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            id="btn-diminuir-fonte"
+            aria-label="A- (diminuir tamanho da fonte)"
+          >
+            A-
+          </button>
+          <button type="button" id="btn-alto-contraste" aria-pressed="false">
+            Alto contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" tabindex="-1">
+      <div class="container">
+        <h1>Planos e coberturas</h1>
+        <p class="lead">
+          Escolha a modalidade que combina com a sua rotina. Todos os planos têm
+          atendimento 24 horas e informações claras sobre prazos e coberturas.
+        </p>
+
+        <img
+          class="ilustracao"
+          src="img/cuidado-familiar.svg"
+          alt=""
+          width="480"
+          height="320"
+        />
+
+        <section class="secao" aria-labelledby="titulo-modalidades">
+          <h2 id="titulo-modalidades">Modalidades de plano</h2>
+          <div class="grade">
+            <article class="card">
+              <svg
+                class="icone"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z" />
+              </svg>
+              <h3>Individual</h3>
+              <p>
+                Para quem quer contratar o próprio plano, com cobertura
+                ambulatorial e hospitalar.
+              </p>
+              <ul>
+                <li>Consultas e exames</li>
+                <li>Internação e cirurgias</li>
+                <li>Telemedicina inclusa</li>
+              </ul>
+            </article>
+            <article class="card">
+              <svg
+                class="icone"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle cx="8" cy="7" r="3" />
+                <circle cx="16" cy="7" r="3" />
+                <circle cx="12" cy="14" r="2.5" />
+                <path
+                  d="M2 21c0-3.9 2.7-7 6-7s6 3.1 6 7zM12 21c0-2.8 1.8-5 4-5s6 2.2 6 5z"
+                />
+              </svg>
+              <h3>Familiar</h3>
+              <p>
+                Para proteger toda a família no mesmo contrato, com um único
+                boleto.
+              </p>
+              <ul>
+                <li>Até 6 pessoas por contrato</li>
+                <li>Pediatria e obstetrícia</li>
+                <li>Acompanhante em internação</li>
+              </ul>
+            </article>
+            <article class="card">
+              <svg
+                class="icone"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16zM17 21V10h2a1 1 0 0 1 1 1v10z"
+                />
+              </svg>
+              <h3>Empresarial</h3>
+              <p>
+                Para empresas e MEIs que querem cuidar de quem trabalha com
+                elas.
+              </p>
+              <ul>
+                <li>A partir de 2 vidas</li>
+                <li>Carências reduzidas</li>
+                <li>Painel de gestão para o RH</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="secao" aria-labelledby="titulo-carencias">
+          <h2 id="titulo-carencias">Prazos de carência e coberturas</h2>
+          <p>
+            Carência é o tempo de espera antes de usar um serviço. Role a tabela
+            para os lados se a sua tela for pequena.
+          </p>
+          <div
+            class="tabela-rolagem"
+            role="region"
+            aria-labelledby="legenda-carencias"
+            tabindex="0"
+          >
+            <table>
+              <caption id="legenda-carencias">
+                Carências e coberturas por procedimento (valores fictícios)
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Procedimento</th>
+                  <th scope="col">Prazo de carência</th>
+                  <th scope="col">Cobertura</th>
+                  <th scope="col">Observações</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Urgência e emergência</th>
+                  <td>24 horas</td>
+                  <td>Pronto-socorro e atendimento hospitalar inicial</td>
+                  <td>Em risco de vida, ligue 192 (SAMU).</td>
+                </tr>
+                <tr>
+                  <th scope="row">Consultas médicas</th>
+                  <td>30 dias</td>
+                  <td>Todas as especialidades reconhecidas</td>
+                  <td>Sem limite de consultas por ano.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Exames simples</th>
+                  <td>30 dias</td>
+                  <td>
+                    Exames de sangue, urina e imagem de baixa complexidade
+                  </td>
+                  <td>Com pedido médico.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Exames de alta complexidade</th>
+                  <td>180 dias</td>
+                  <td>Ressonância, tomografia e cintilografia</td>
+                  <td>Com pedido médico e autorização.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Internações e cirurgias</th>
+                  <td>180 dias</td>
+                  <td>Quarto coletivo ou apartamento, conforme o plano</td>
+                  <td>Cirurgias eletivas com autorização prévia.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Partos</th>
+                  <td>300 dias</td>
+                  <td>
+                    Parto normal ou cesárea e cuidados com o recém-nascido
+                  </td>
+                  <td>Pré-natal liberado após 30 dias.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="nota">
+            Valores e prazos fictícios, criados apenas para este estudo. Em um
+            plano real, consulte o contrato e as regras da ANS.
+          </p>
+        </section>
+
+        <div class="acoes">
+          <a class="btn" href="contato.html">Solicitar cotação</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <section aria-labelledby="rodape-institucional">
+          <h2 id="rodape-institucional">VivaVida Saúde</h2>
+          <p>
+            Operadora fictícia criada para fins didáticos. Registro ANS nº
+            000000 (fictício).
+          </p>
+          <p>Cuidar de você com clareza, respeito e acessibilidade.</p>
+        </section>
+        <section aria-labelledby="rodape-emergencia">
+          <h2 id="rodape-emergencia">Emergência e ouvidoria</h2>
+          <ul class="lista-simples">
+            <li>Risco de vida: ligue <a href="tel:192">192 (SAMU)</a></li>
+            <li>
+              Central 24 horas: <a href="tel:08000000000">0800 000 0000</a>
+            </li>
+            <li>
+              Ouvidoria: <a href="tel:08000000001">0800 000 0001</a> ou
+              <a href="mailto:ouvidoria@vivavida.example"
+                >ouvidoria@vivavida.example</a
+              >
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="container">
+        <p class="copy">
+          <small
+            >&copy; <span id="ano-atual">2026</span> VivaVida Saúde. Todos os
+            direitos reservados.</small
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

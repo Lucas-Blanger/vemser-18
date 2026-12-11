@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" font-family="Arial, Helvetica, sans-serif">
+  <rect width="840" height="220" rx="20" fill="#e8f1f8"/>
+  <g>
+    <rect x="20" y="20" width="236" height="180" rx="16" fill="#ffffff" stroke="#0a58a8" stroke-width="3"/>
+    <circle cx="56" cy="58" r="22" fill="#0a58a8"/>
+    <text x="56" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+    <text x="40" y="112" font-size="18" font-weight="700" fill="#10243a">Preencha o formulário</text>
+    <text x="40" y="140" font-size="15" fill="#3b4f66">Informe seus dados e a</text>
+    <text x="40" y="162" font-size="15" fill="#3b4f66">modalidade de interesse.</text>
+  </g>
+  <path d="M262 110h24m-8-8l8 8-8 8" fill="none" stroke="#0a58a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="302" y="20" width="236" height="180" rx="16" fill="#ffffff" stroke="#0a58a8" stroke-width="3"/>
+    <circle cx="338" cy="58" r="22" fill="#0a58a8"/>
+    <text x="338" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">2</text>
+    <text x="322" y="112" font-size="18" font-weight="700" fill="#10243a">Receba a proposta</text>
+    <text x="322" y="140" font-size="15" fill="#3b4f66">Um consultor retorna em</text>
+    <text x="322" y="162" font-size="15" fill="#3b4f66">até 1 dia útil.</text>
+  </g>
+  <path d="M544 110h24m-8-8l8 8-8 8" fill="none" stroke="#0a58a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="584" y="20" width="236" height="180" rx="16" fill="#ffffff" stroke="#0b6b4d" stroke-width="3"/>
+    <circle cx="620" cy="58" r="22" fill="#0b6b4d"/>
+    <text x="620" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+    <text x="604" y="112" font-size="18" font-weight="700" fill="#10243a">Ative o seu plano</text>
+    <text x="604" y="140" font-size="15" fill="#3b4f66">Assine e use os serviços</text>
+    <text x="604" y="162" font-size="15" fill="#3b4f66">após as carências.</text>
+  </g>
+</svg>
