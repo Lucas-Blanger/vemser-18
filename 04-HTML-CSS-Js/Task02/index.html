@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AstroQuadros (Nebula Prints) — Loja vitrine de quadros decorativos astronômicos com fotografias reais da API NASA APOD, cálculo de entrega via ViaCEP e encomenda direta pelo WhatsApp."
+    />
+    <title>
+      AstroQuadros - Nebula Prints | Quadros Decorativos Astronômicos
+    </title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Gelasio:wght@700&family=Lato:wght@400;700&family=Spline+Sans+Mono:wght@500&display=swap"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Gelasio:wght@700&family=Lato:wght@400;700&family=Spline+Sans+Mono:wght@500&display=swap"
+    /></noscript>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70&fm=webp"
+      imagesrcset="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=480&q=70&fm=webp 480w, https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70&fm=webp 800w"
+      imagesizes="(min-width: 768px) 45vw, 100vw"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <!-- Link de salto para navegação por teclado (WCAG 2.4.1) -->
+    <a href="#conteudo-principal" class="skip-link"
+      >Pular para o conteúdo principal</a
+    >
+
+    <header class="header" id="topo">
+      <!-- Barra de Acessibilidade -->
+      <div class="barra-acessibilidade">
+        <div class="container barra-acessibilidade-inner">
+          <div
+            class="acessibilidade-controles"
+            role="toolbar"
+            aria-label="Controles de acessibilidade"
+          >
+            <button
+              type="button"
+              id="btn-font-decrease"
+              class="btn-acessibilidade"
+              aria-label="Diminuir tamanho da fonte"
+              title="Diminuir fonte (A-)"
+            >
+              A-
+            </button>
+            <button
+              type="button"
+              id="btn-font-increase"
+              class="btn-acessibilidade"
+              aria-label="Aumentar tamanho da fonte"
+              title="Aumentar fonte (A+)"
+            >
+              A+
+            </button>
+            <button
+              type="button"
+              id="btn-contraste"
+              class="btn-acessibilidade"
+              aria-pressed="false"
+            >
+              Alto Contraste
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Região viva para anúncios de acessibilidade -->
+      <div id="status-acessibilidade" class="sr-only" aria-live="polite"></div>
+
+      <!-- Navegação Principal -->
+      <div class="container header-content">
+        <a
+          href="#topo"
+          class="logo"
+          aria-label="AstroQuadros - Nebula Prints - Página Inicial"
+        >
+          <img
+            src="images/logo-64.webp"
+            srcset="images/logo-64.webp 1x, images/logo-128.webp 2x"
+            alt="Logotipo AstroQuadros"
+            class="logo-img"
+            width="48"
+            height="48"
+          />
+          <span class="logo-texto">
+            <strong>Astro<span>Quadros</span></strong>
+            <small>Nebula Prints</small>
+          </span>
+        </a>
+
+        <nav aria-label="Navegação principal">
+          <button
+            type="button"
+            class="menu-toggle"
+            id="btn-menu"
+            aria-expanded="false"
+            aria-controls="menu-lista"
+            aria-label="Abrir menu de navegação"
+          >
+            ☰
+          </button>
+
+          <ul class="nav-list" id="menu-lista">
+            <li><a href="#vitrine">Galeria NASA</a></li>
+            <li><a href="#entrega">Calcular CEP</a></li>
+            <li><a href="#sobre">Ateliê &amp; Localização</a></li>
+            <li>
+              <a
+                href="https://wa.me/5548999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20AstroQuadros%20e%20gostaria%20de%20tirar%20d%C3%BAvidas%20sobre%20os%20quadros%20astron%C3%B4micos."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-whatsapp-nav"
+                aria-label="Falar com a AstroQuadros no WhatsApp (abre em nova aba)"
+              >
+                WhatsApp
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <!-- Hero Editorial -->
+      <section class="hero" aria-labelledby="hero-titulo">
+        <div class="container hero-grid">
+          <div class="hero-texto">
+            <h1 id="hero-titulo">O Universo na Sua Parede.</h1>
+            <p>
+              Cada fotografia real capturada pelos telescópios da NASA ganha
+              vida em quadros decorativos de alta resolução, impressos em papel
+              algodão museológico no nosso ateliê em Florianópolis com encomenda
+              direta pelo WhatsApp.
+            </p>
+            <div class="hero-acoes">
+              <a href="#vitrine" class="btn-primary">Explorar Quadros</a>
+              <a href="#entrega" class="btn-outline">Consultar Entrega (CEP)</a>
+            </div>
+          </div>
+
+          <figure class="hero-imagem">
+            <div class="moldura-hero">
+              <img
+                id="hero-foto-nasa"
+                src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70&fm=webp"
+                srcset="
+                  https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=480&q=70&fm=webp 480w,
+                  https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70&fm=webp 800w
+                "
+                sizes="(min-width: 768px) 45vw, 100vw"
+                alt="Nebulosa cósmica fotografada em alta resolução emoldurada"
+                width="800"
+                height="600"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <figcaption id="hero-legenda" class="hero-legenda">
+              Destaque do acervo cósmico • Impressão Fine Art em alta definição
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Vitrine Astronômica (Consumo de API NASA APOD) -->
+      <section
+        id="vitrine"
+        class="vitrine container"
+        aria-labelledby="vitrine-titulo"
+      >
+        <div class="vitrine-header">
+          <div>
+            <h2 id="vitrine-titulo">Vitrine Astronômica</h2>
+            <p id="nasa-status-text" aria-live="polite">
+              Carregando fotografias oficiais da NASA (APOD)...
+            </p>
+          </div>
+
+          <div
+            class="controles-vitrine"
+            role="region"
+            aria-label="Controles da galeria de quadros"
+          >
+            <div
+              class="filtros-grupo"
+              role="group"
+              aria-label="Filtrar quadros por faixa de preço"
+            >
+              <button
+                type="button"
+                class="btn-filtro ativo"
+                data-filtro="todos"
+                aria-pressed="true"
+              >
+                Todos
+              </button>
+              <button
+                type="button"
+                class="btn-filtro"
+                data-filtro="essencial"
+                aria-pressed="false"
+              >
+                Até R$ 140
+              </button>
+              <button
+                type="button"
+                class="btn-filtro"
+                data-filtro="premium"
+                aria-pressed="false"
+              >
+                Edição Premium
+              </button>
+            </div>
+
+            <button type="button" id="btn-carregar-nasa" class="btn-secondary">
+              ↻ Novas Fotos NASA (API)
+            </button>
+          </div>
+        </div>
+
+        <!-- Região viva para leitores de tela -->
+        <div id="status-vitrine" class="sr-only" aria-live="polite"></div>
+
+        <!-- Grid de Cards -->
+        <div class="cards-grid" id="quadros-grid">
+          <!-- Cards renderizados dinamicamente via JS -->
+        </div>
+      </section>
+
+      <!-- Formulário de Entrega e Encomenda com ViaCEP -->
+      <section id="entrega" class="secao-form" aria-labelledby="form-titulo">
+        <div class="container">
+          <div class="entrega-layout">
+            <div class="entrega-info">
+              <span class="hero-badge">Entrega para Todo o Brasil</span>
+              <h2 id="form-titulo">Calcule sua Entrega e Encomende</h2>
+              <p>
+                Informe seu CEP para preencher o endereço automaticamente via
+                <strong>ViaCEP</strong>, simular o prazo de envio a partir de
+                Florianópolis e já montar sua encomenda personalizada.
+              </p>
+
+              <div class="info-card">
+                <h3>Embalagem Museológica Reforçada</h3>
+                <p>
+                  Cantoneiras protetoras, filme antirrisco e caixa dupla para
+                  seu quadro chegar intacto em qualquer região do país.
+                </p>
+                <div
+                  id="frete-resultado"
+                  class="frete-resultado"
+                  role="status"
+                  aria-live="polite"
+                  hidden
+                ></div>
+              </div>
+            </div>
+
+            <div class="form-wrapper">
+              <form id="form-encomenda" novalidate>
+                <!-- Grupo 1: Dados da Encomenda -->
+                <fieldset>
+                  <legend>1. Dados do Pedido</legend>
+
+                  <div class="form-grid">
+                    <div class="campo">
+                      <label for="nome"
+                        >Nome completo <span aria-hidden="true">*</span></label
+                      >
+                      <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        required
+                        minlength="3"
+                        autocomplete="name"
+                        placeholder="Seu nome"
+                        aria-describedby="erro-nome"
+                      />
+                      <span
+                        class="mensagem-erro"
+                        id="erro-nome"
+                        role="alert"
+                      ></span>
+                    </div>
+
+                    <div class="campo">
+                      <label for="telefone"
+                        >WhatsApp <span aria-hidden="true">*</span></label
+                      >
+                      <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        required
+                        placeholder="(48) 99999-9999"
+                        maxlength="15"
+                        autocomplete="tel"
+                        aria-describedby="erro-telefone"
+                      />
+                      <span
+                        class="mensagem-erro"
+                        id="erro-telefone"
+                        role="alert"
+                      ></span>
+                    </div>
+
+                    <div class="campo">
+                      <label for="quadro-escolhido"
+                        >Quadro desejado
+                        <span aria-hidden="true">*</span></label
+                      >
+                      <select
+                        id="quadro-escolhido"
+                        name="quadro"
+                        required
+                        aria-describedby="erro-quadro-escolhido"
+                      >
+                        <option value="">
+                          Selecione um quadro da galeria...
+                        </option>
+                      </select>
+                      <span
+                        class="mensagem-erro"
+                        id="erro-quadro-escolhido"
+                        role="alert"
+                      ></span>
+                    </div>
+
+                    <div class="campo">
+                      <label for="moldura"
+                        >Moldura &amp; Tamanho
+                        <span aria-hidden="true">*</span></label
+                      >
+                      <select
+                        id="moldura"
+                        name="moldura"
+                        required
+                        aria-describedby="erro-moldura"
+                      >
+                        <option value="Preta Fosca (A3 - 30x42cm)">
+                          Preta Fosca (A3 - 30x42cm)
+                        </option>
+                        <option value="Dourada Acetinada (A3 - 30x42cm)">
+                          Dourada Acetinada (A3 - 30x42cm)
+                        </option>
+                        <option value="Madeira Natural (A2 - 42x60cm)">
+                          Madeira Natural (A2 - 42x60cm)
+                        </option>
+                        <option value="Preta Fosca (A2 - 42x60cm)">
+                          Preta Fosca (A2 - 42x60cm)
+                        </option>
+                      </select>
+                      <span
+                        class="mensagem-erro"
+                        id="erro-moldura"
+                        role="alert"
+                      ></span>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- Grupo 2: Endereço via ViaCEP -->
+                <fieldset>
+                  <legend>2. Endereço de Entrega (Busca ViaCEP)</legend>
+
+                  <div class="form-grid">
+                    <div class="campo campo-full">
+                      <label for="cep"
+                        >CEP <span aria-hidden="true">*</span></label
+                      >
+                      <div class="cep-wrapper">
+                        <input
+                          type="text"
+                          id="cep"
+                          name="cep"
+                          required
+                          placeholder="88015-902"
+                          maxlength="9"
+                          inputmode="numeric"
+                          aria-describedby="erro-cep status-cep"
+                        />
+                        <button
+                          type="button"
+                          id="btn-buscar-cep"
+                          class="btn-primary btn-cep"
+                        >
+                          Buscar CEP
+                        </button>
+                      </div>
+                      <span
+                        id="status-cep"
+                        class="loader-texto"
+                        aria-live="polite"
+                      ></span>
+                      <span
+                        class="mensagem-erro"
+                        id="erro-cep"
+                        role="alert"
+                      ></span>
+                    </div>
+
+                    <div class="campo">
+                      <label for="logradouro"
+                        >Rua / Avenida <span aria-hidden="true">*</span></label
+                      >
+                      <input
+                        type="text"
+                        id="logradouro"
+                        name="logradouro"
+                        required
+                        placeholder="Preenchido pelo CEP"
+                        aria-describedby="erro-logradouro"
+                      />
+                      <span
+                        class="mensagem-erro"
+                        id="erro-logradouro"
+                        role="alert"
+                      ></span>
+                    </div>
+
+                    <div class="campo">
+                      <label for="numero"
+                        >Número <span aria-hidden="true">*</span></label
+                      >
+                      <input
+                        type="text"
+                        id="numero"
+                        name="numero"
+                        required
+                        placeholder="Ex: 2468"
+                        aria-describedby="erro-numero"
+                      />
+                      <span
+                        class="mensagem-erro"
+                        id="erro-numero"
+                        role="alert"
+                      ></span>
+                    </div>
+
+                    <div class="campo">
+                      <label for="bairro"
+                        >Bairro <span aria-hidden="true">*</span></label
+                      >
+                      <input
+                        type="text"
+                        id="bairro"
+                        name="bairro"
+                        required
+                        placeholder="Bairro"
+                        aria-describedby="erro-bairro"
+                      />
+                      <span
+                        class="mensagem-erro"
+                        id="erro-bairro"
+                        role="alert"
+                      ></span>
+                    </div>
+
+                    <div class="campo">
+                      <label for="cidade"
+                        >Cidade / UF <span aria-hidden="true">*</span></label
+                      >
+                      <input
+                        type="text"
+                        id="cidade"
+                        name="cidade"
+                        required
+                        placeholder="Cidade / UF"
+                        aria-describedby="erro-cidade"
+                      />
+                      <span
+                        class="mensagem-erro"
+                        id="erro-cidade"
+                        role="alert"
+                      ></span>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <button type="submit" class="btn-primary btn-submit">
+                  Gerar Resumo e Encomendar no WhatsApp
+                </button>
+              </form>
+
+              <!-- Feedback final de envio -->
+              <div
+                id="feedback-formulario"
+                class="feedback-box"
+                role="status"
+                aria-live="polite"
+                tabindex="-1"
+                hidden
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Completo com Localização em Florianópolis -->
+    <footer id="sobre" class="footer">
+      <div class="container footer-grid">
+        <div class="footer-marca">
+          <a href="#topo" class="logo footer-logo">
+            <img
+              src="images/logo-64.webp"
+              srcset="images/logo-64.webp 1x, images/logo-128.webp 2x"
+              alt="Logotipo AstroQuadros"
+              class="logo-img"
+              width="52"
+              height="52"
+            />
+            <span class="logo-texto">
+              <strong>Astro<span>Quadros</span></strong>
+              <small>Nebula Prints</small>
+            </span>
+          </a>
+          <p class="footer-descricao">
+            Transformamos capturas oficiais da NASA (APOD) em quadros
+            decorativos fine art com acabamento de galeria. Produzido sob
+            encomenda em Florianópolis com envio seguro para todo o Brasil.
+          </p>
+          <p class="footer-badges">
+            NASA APOD API • ViaCEP • VLibras • WCAG AAA
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Navegação</h3>
+          <ul>
+            <li><a href="#vitrine">Galeria NASA APOD</a></li>
+            <li><a href="#entrega">Calcular Entrega (CEP)</a></li>
+            <li>
+              <a
+                href="https://wa.me/5548999999999?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20quadros%20da%20AstroQuadros."
+                target="_blank"
+                rel="noopener noreferrer"
+                >Atendimento via WhatsApp</a
+              >
+            </li>
+          </ul>
+
+          <div class="footer-contato">
+            <h4>Atendimento</h4>
+            <p>Seg a Sex: 09h às 18h • Sáb: 09h às 13h</p>
+            <p>WhatsApp: (48) 99999-9999</p>
+            <p>contato@astroquadros.com.br</p>
+          </div>
+        </div>
+
+        <div class="footer-localizacao">
+          <h3>Nosso Ateliê em Florianópolis</h3>
+          <address class="footer-endereco">
+            Rua Bocaiúva, 2468 — Centro<br />
+            Florianópolis — SC, CEP 88015-902
+          </address>
+
+          <div class="mapa-container">
+            <iframe
+              title="Mapa de localização do Ateliê AstroQuadros em Florianópolis, SC"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-48.5605%2C-27.5960%2C-48.5385%2C-27.5810&layer=mapnik&marker=-27.5885%2C-48.5495"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Florianopolis+SC+Rua+Bocaiuva+2468"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link-mapa"
+          >
+            Abrir localização no Google Maps ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>
+            AstroQuadros — Nebula Prints &copy; <span id="ano-atual"></span>.
+            Todos os direitos reservados.
+          </p>
+          <p>Florianópolis, Santa Catarina • Brasil</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Widget Oficial VLibras (API de Libras) -->
+    <div vw class="enabled">
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+      </div>
+    </div>
+  </body>
+</html>
