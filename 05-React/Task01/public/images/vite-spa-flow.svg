@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a1a1aa"/>
+    </marker>
+  </defs>
+
+  <text x="25" y="36" font-size="11" letter-spacing="1.2" fill="#71717a">FLUXO DE INICIALIZAÇÃO DE UMA SPA COM VITE</text>
+
+  <g>
+    <rect x="25" y="60" width="160" height="110" rx="12" fill="#ffffff" stroke="#d4d4d8"/>
+    <text x="45" y="88" font-size="13" font-weight="600" fill="#18181b">index.html</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#52525b">
+      <text x="45" y="114">&lt;div id="root"&gt;</text>
+      <text x="45" y="130">&lt;script</text>
+      <text x="45" y="146">  src="main.tsx"&gt;</text>
+    </g>
+
+    <rect x="219" y="60" width="160" height="110" rx="12" fill="#eef2ff" stroke="#a5b4fc"/>
+    <text x="239" y="88" font-size="13" font-weight="600" fill="#3730a3">src/main.tsx</text>
+    <text x="239" y="112" font-size="11.5" fill="#4338ca">createRoot(#root)</text>
+    <text x="239" y="130" font-size="11.5" fill="#4338ca">.render(&lt;App /&gt;)</text>
+    <text x="239" y="152" font-size="10.5" fill="#6366f1">react-dom/client</text>
+
+    <rect x="413" y="60" width="160" height="110" rx="12" fill="#ffffff" stroke="#d4d4d8"/>
+    <text x="433" y="88" font-size="13" font-weight="600" fill="#18181b">src/App.tsx</text>
+    <text x="433" y="112" font-size="11.5" fill="#71717a">&lt;RouterProvider&gt;</text>
+    <text x="433" y="130" font-size="11.5" fill="#71717a">componentes e</text>
+    <text x="433" y="148" font-size="11.5" fill="#71717a">estado da UI</text>
+
+    <rect x="607" y="60" width="160" height="110" rx="12" fill="#ffffff" stroke="#d4d4d8"/>
+    <text x="627" y="88" font-size="13" font-weight="600" fill="#18181b">React Router</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#52525b">
+      <text x="627" y="114">/        → Home</text>
+      <text x="627" y="130">/sobre   → Sobre</text>
+      <text x="627" y="146">/contato → Contato</text>
+    </g>
+
+    <rect x="801" y="60" width="134" height="110" rx="12" fill="#18181b"/>
+    <text x="821" y="88" font-size="13" font-weight="600" fill="#ffffff">DOM real</text>
+    <text x="821" y="112" font-size="11.5" fill="#d4d4d8">React DOM</text>
+    <text x="821" y="130" font-size="11.5" fill="#d4d4d8">aplica só o</text>
+    <text x="821" y="148" font-size="11.5" fill="#d4d4d8">que mudou</text>
+  </g>
+
+  <g stroke="#a1a1aa" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <line x1="187" y1="115" x2="215" y2="115"/>
+    <line x1="381" y1="115" x2="409" y2="115"/>
+    <line x1="575" y1="115" x2="603" y2="115"/>
+    <line x1="769" y1="115" x2="797" y2="115"/>
+  </g>
+
+  <!-- Linha inferior: onde acontece -->
+  <line x1="25" y1="210" x2="935" y2="210" stroke="#e4e4e7"/>
+  <g font-size="11.5">
+    <circle cx="33" cy="245" r="4" fill="#a1a1aa"/>
+    <text x="46" y="249" fill="#52525b"><tspan font-weight="600" fill="#18181b">Servidor estático</tspan> entrega sempre o mesmo HTML quase vazio + bundle JS</text>
+    <circle cx="33" cy="277" r="4" fill="#4f46e5"/>
+    <text x="46" y="281" fill="#52525b"><tspan font-weight="600" fill="#18181b">Navegador</tspan> baixa o JS, monta a árvore React e troca de “página” sem recarregar (CSR)</text>
+  </g>
+</svg>

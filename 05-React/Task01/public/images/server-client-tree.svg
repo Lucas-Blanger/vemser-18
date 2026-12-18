@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+  <!-- Ligações -->
+  <g stroke="#d4d4d8" stroke-width="1.5" fill="none">
+    <path d="M480 84 V110 H240 V136"/>
+    <path d="M480 110 H720 V136"/>
+    <path d="M240 186 V236"/>
+    <path d="M720 186 V210 H600 V236"/>
+    <path d="M720 210 H840 V236"/>
+  </g>
+
+  <!-- Fronteira "use client" -->
+  <rect x="140" y="222" width="200" height="84" rx="14" fill="none" stroke="#f59e0b" stroke-dasharray="5 5"/>
+  <rect x="740" y="222" width="200" height="84" rx="14" fill="none" stroke="#f59e0b" stroke-dasharray="5 5"/>
+  <text x="152" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#b45309">"use client"</text>
+  <text x="752" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#b45309">"use client"</text>
+
+  <!-- Nós server -->
+  <g font-size="13" font-weight="600">
+    <rect x="400" y="34" width="160" height="50" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+    <text x="480" y="56" text-anchor="middle" fill="#065f46">layout.tsx</text>
+    <text x="480" y="73" text-anchor="middle" font-size="10.5" font-weight="400" fill="#047857">Server</text>
+
+    <rect x="160" y="136" width="160" height="50" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+    <text x="240" y="158" text-anchor="middle" fill="#065f46">Header</text>
+    <text x="240" y="175" text-anchor="middle" font-size="10.5" font-weight="400" fill="#047857">Server</text>
+
+    <rect x="640" y="136" width="160" height="50" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+    <text x="720" y="158" text-anchor="middle" fill="#065f46">page.tsx</text>
+    <text x="720" y="175" text-anchor="middle" font-size="10.5" font-weight="400" fill="#047857">Server · busca dados</text>
+
+    <rect x="520" y="236" width="160" height="50" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+    <text x="600" y="258" text-anchor="middle" fill="#065f46">Section</text>
+    <text x="600" y="275" text-anchor="middle" font-size="10.5" font-weight="400" fill="#047857">Server · só HTML</text>
+
+    <!-- Nós client -->
+    <rect x="160" y="236" width="160" height="50" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+    <text x="240" y="258" text-anchor="middle" fill="#92400e">NavLink</text>
+    <text x="240" y="275" text-anchor="middle" font-size="10.5" font-weight="400" fill="#b45309">Client · usePathname</text>
+
+    <rect x="760" y="236" width="160" height="50" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+    <text x="840" y="258" text-anchor="middle" fill="#92400e">ClickCounter</text>
+    <text x="840" y="275" text-anchor="middle" font-size="10.5" font-weight="400" fill="#b45309">Client · useState</text>
+  </g>
+
+  <!-- Legenda -->
+  <line x1="20" y1="336" x2="940" y2="336" stroke="#f4f4f5"/>
+  <g font-size="12">
+    <rect x="20" y="356" width="14" height="14" rx="4" fill="#ecfdf5" stroke="#6ee7b7"/>
+    <text x="42" y="368" fill="#3f3f46"><tspan font-weight="600">Server Component</tspan> — renderiza no servidor, 0 KB de JS do componente no navegador</text>
+    <rect x="600" y="356" width="14" height="14" rx="4" fill="#fffbeb" stroke="#fcd34d"/>
+    <text x="622" y="368" fill="#3f3f46"><tspan font-weight="600">Client Component</tspan> — entra no bundle e hidrata</text>
+  </g>
+</svg>
